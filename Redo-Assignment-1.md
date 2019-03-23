@@ -2,31 +2,53 @@ Youtube:- https://youtu.be/k2pf31CJmFM
 
 Output:-
 1. 
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Actor.PNG)
+
 2.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Use%20Case%20and%20UUCP.PNG)
+
 3.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/TF1.PNG)
+
 4.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/TF2.PNG)
+
 5. 
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/EF1.PNG)
+
 6.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Ef2.PNG)
+
 7.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/manHours%20and%20AdjustmanHour.PNG)
+
 8.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/weightReport.PNG)
+
 
 Wrong Input
 1.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Wrong%201.PNG)
+
 2.
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Wrong%202.PNG)
+
 3.
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Wrong%203.PNG)
 
+
 Class Diagram:-
+
 ![](https://github.com/slyee96/253290-STIW3054-A182-A1-Redo/blob/master/Class%20Diagram.png)
 
 Reference
