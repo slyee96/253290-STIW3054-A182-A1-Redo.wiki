@@ -1,4 +1,4 @@
-Youtube:- https://youtu.be/k2pf31CJmFM
+Youtube:- https://www.youtube.com/watch?v=iktcnZ4fVKo
 
 Output:-
 1. 
